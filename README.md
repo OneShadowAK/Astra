@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YoMitsuApp/.github/main/assets/yomitsu_logo.png" width="108" height="108" alt="OneShadowAK Logo" />
+  <img src="https://raw.githubusercontent.com/YoMitsuApp/.github/main/assets/yomitsu-app-logo.png" width="108" height="108" alt="YoMiTsu Digital Neko App Logo" />
   <h1>Astra</h1>
   <h3><em>Next-Generation Pure-Kotlin Manga, Manhwa &amp; Manhua Reader</em></h3>
   <p>Open-source Android manga reader built with Kotlin, Material You, offline CBZ downloads &amp; multi-service tracking.</p>
@@ -31,5 +31,5 @@
 <p>
   <a href="https://github.com/KotatsuApp/Kotatsu"><img src="https://img.shields.io/badge/kotatsu-GitHub-475569?style=flat&logo=github&logoColor=white&labelColor=555555" alt="Kotatsu" /></a>
   <a href="https://github.com/kotatsu-redo/Kotatsu-Redo"><img src="https://img.shields.io/badge/kotatsu--redo-GitHub-6e56cf?style=flat&logo=github&logoColor=white&labelColor=555555" alt="Kotatsu-Redo" /></a>
-  <a href="https://github.com/YoMitsuApp/YoMiTsu"><img src="https://img.shields.io/badge/flagship-YoMiTsu_v5.0.8-6e56cf?style=flat&logo=android&logoColor=white&labelColor=555555" alt="YoMiTsu v5.0.8" /></a>
+  <a href="https://github.com/YoMitsuApp/YoMiTsu"><img src="https://img.shields.io/badge/flagship-YoMiTsu_v5.2.0-6e56cf?style=flat&logo=android&logoColor=white&labelColor=555555" alt="YoMiTsu v5.2.0" /></a>
 </p>
